@@ -1,0 +1,3 @@
+[submodule "espeak-br"]
+	path = espeak-br
+	url = https://github.com/fabiolimace/espeak-br.git
