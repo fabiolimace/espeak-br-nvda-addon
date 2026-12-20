@@ -1,3 +1,6 @@
 [submodule "espeak-br"]
 	path = espeak-br
 	url = https://github.com/fabiolimace/espeak-br.git
+[submodule "sonic"]
+	path = sonic
+	url = https://github.com/espeak-ng/sonic.git
