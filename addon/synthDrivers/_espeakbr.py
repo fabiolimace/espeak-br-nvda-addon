@@ -1,7 +1,11 @@
 # A part of NonVisual Desktop Access (NVDA)
-# Copyright (C) 2007-2026 NV Access Limited, Peter Vágner
+# Copyright (C) 2007-2026 NV Access Limited, Peter Vágner, Fabio Lima
 # This file is covered by the GNU General Public License.
 # See the file COPYING for more details.
+#
+# Modified on 2026-11-02 by Fabio Lima: use the eSpeak BR DLL included with the add-on.
+#
+
 
 import nvwave  # noqa: I001
 import threading
@@ -9,7 +13,6 @@ import queue
 from ctypes import cdll, CFUNCTYPE, c_int, c_void_p, POINTER, sizeof, c_short
 from ctypes import *
 import config
-import globalVars
 from logHandler import log
 import os
 
@@ -416,6 +419,7 @@ def getVariantDict():
 	# Translators: name of the default espeak varient.
 	variantDict = {"none": pgettext("espeakVarient", "none")}
 	for fileName in os.listdir(dir):
+		name = None
 		absFilePath = os.path.join(dir, fileName)
 		if os.path.isfile(absFilePath):
 			# In python 3, open assumes the default system encoding by default.

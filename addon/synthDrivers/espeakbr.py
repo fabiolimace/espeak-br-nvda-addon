@@ -1,7 +1,11 @@
 # A part of NonVisual Desktop Access (NVDA)
-# Copyright (C) 2007-2026 NV Access Limited, Peter Vágner, Aleksey Sadovoy, Leonard de Ruijter
+# Copyright (C) 2007-2026 NV Access Limited, Peter Vágner, Aleksey Sadovoy, Leonard de Ruijter, Fabio Lima
 # This file is covered by the GNU General Public License.
 # See the file COPYING for more details.
+#
+# Modified on 2026-11-02 by Fabio Lima: use the eSpeak BR DLL included with the add-on.
+#
+
 
 import os  # noqa: I001
 from collections import OrderedDict
