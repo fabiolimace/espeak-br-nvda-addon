@@ -218,3 +218,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# NVDA add-on packages and compiled eSpeak NG binaries
+*.nvda-addon
+addon/synthDrivers/espeak-ng.dll
+addon/synthDrivers/espeak-ng-data/
